@@ -20,7 +20,7 @@ No real credentials or personal data are used. Every test runs on one machine ag
 | `data/environment_*.json` | Hardware/software versions recorded at the start of each experiment |
 | `data/run_log.txt` | Console log of the full measurement session |
 | `results/` | Generated tables (`tables.md`, `*_summary.csv`) and figures |
-| `paper/` | Manuscript (Markdown source, HTML, PDF) |
+
 
 ## Requirements
 
@@ -28,7 +28,6 @@ No real credentials or personal data are used. Every test runs on one machine ag
 * Bun ≥ 1.4 (tested with 1.4.4)
 * Go ≥ 1.21 (tested with 1.27.3) – only to build the load generator
 * Python ≥ 3.10 (standard library for running; `numpy`, `matplotlib`, `markdown` for analysis — see `requirements.txt`)
-* Chromium (optional, to print the paper to PDF)
 
 ## Run
 
