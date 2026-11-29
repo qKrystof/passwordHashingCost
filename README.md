@@ -14,7 +14,7 @@ No real credentials or personal data are used. Every test runs on one machine ag
 | `loadgen/main.go` | Closed-loop HTTP load generator that records every request (Go, standard library only) |
 | `bench/run.py` | Experiment orchestrator: starts a fresh server per run, pins CPUs, samples RSS/CPU, randomises run order (Python standard library only) |
 | `analysis/analyze.py` | Builds summary tables and figures from the raw data (numpy, matplotlib) |
-| `data/*_runs.csv` | One row per run (per-run summary) for experiments E1 `main`, E2 `cores`, E3 `memlimit` |
+| `data/*_runs.csv` | One row per run (per-run summary) for experiments E1 `main`, E2 `cores`, E3 `memlimit`, E4 `memthreshold` |
 | `data/raw/<exp>/<run>.csv.gz` | Raw per-request records: completion time, latency (µs), HTTP status |
 | `data/raw/<exp>/<run>.samples.csv.gz` | 10 Hz samples of server RSS, peak RSS, CPU time, load-generator CPU time, system CPU |
 | `data/environment_*.json` | Hardware/software versions recorded at the start of each experiment |
