@@ -49,8 +49,6 @@ python3 bench/run.py memthreshold  # E4: Argon2id 64 MiB under 512 MiB, c=4..12 
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python analysis/analyze.py
 
-# 5. paper (Markdown -> HTML -> PDF)
-.venv/bin/python paper/build.py
 ```
 
 `bench/run.py` resumes an interrupted experiment (runs already in `data/<exp>_runs.csv` are skipped).
